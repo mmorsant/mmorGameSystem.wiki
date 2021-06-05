@@ -8,13 +8,6 @@ _Class or function name (search with ctrl+F)._
 ***
 `References:`
 > ## createWorld
-2. **Height** (unsigned short), set the grid of the world height size // **Width** (unsigned short), set the grid of the world width size.
 > ## setTiles
-
 > ## frame
-
 > ## mmorGS
-1. Class.
-2. none.
-3. Its the class of the game system: it serves as a type for the game object.
-4. Initializes with a constructor all the variables inside the class to default values.
